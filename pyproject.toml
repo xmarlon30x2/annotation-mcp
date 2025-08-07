@@ -1,0 +1,20 @@
+[project]
+name = "annotation-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "xmarlon30x2", email = "xmarlon360x2@gmail.com" }
+]
+requires-python = ">=3.13.2"
+dependencies = [
+    "mcp[cli]>=1.6.0",
+    "pydantic>=2.11.7",
+]
+
+[project.scripts]
+annotation-mcp = "annotation_mcp:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
